@@ -1,5 +1,10 @@
 # ConneXus 🔗
 
+> [!IMPORTANT]
+> **Repositorio archivado.** Esta es la versión de ConneXus que se entregó como Trabajo de Fin de Grado (junio de 2025) y se conserva tal cual, sin mantenimiento. El backend de Supabase de esta versión ya no existe, así que la app no funciona.
+>
+> El desarrollo continúa en **[MendietaGarciaAlejandro/ConneXus](https://github.com/MendietaGarciaAlejandro/ConneXus)**.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)  
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.8-blue.svg)]  
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-green.svg)]
